@@ -12,9 +12,9 @@
 * Replace placeholder images
 
 Work out design kinks:
-* Footer: bottom spacing
-* Marquee glitch
-* Navbar grids horizontal scroll issue
+* Fix footer bottom spacing
+* Solve marquee glitch
+* Fix <nav> grids horizontal scroll issue
 
 **TOFU v2.0** - August/September 2022
 * Adapt for Desktop
